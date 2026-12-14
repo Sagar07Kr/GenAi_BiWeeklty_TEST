@@ -9,10 +9,10 @@ from titancloud.generation import call_gemini, validate
 def retriever():
     return Retriever()
 
-def answer_with_trace(question: str):
+def answer_with_trace(question: str, *, page=None):
     if not isinstance(question, str):
         raise TypeError('question must be a string')
-    chunks = retriever().retrieve(question)
+    chunks = retriever().retrieve(question, page=page)
     if not chunks:
         return {'answer': '[not found]', 'sources': []}, {'retrieved': [], 'evidence': [], 'generation': {'skipped': 'no candidates'}}
     raw, generation = call_gemini(question, chunks)

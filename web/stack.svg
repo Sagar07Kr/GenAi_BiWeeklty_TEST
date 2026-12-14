@@ -1,0 +1,35 @@
+<svg viewBox="0 0 480 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <pattern id="grid" width="80" height="40" patternUnits="userSpaceOnUse"><path d="M0 0L80 40M80 0L0 40" stroke="#78a3ff" opacity=".42" stroke-width=".8"/></pattern>
+ <radialGradient id="mist"><stop stop-color="white"/><stop offset=".58" stop-color="white" stop-opacity=".7"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+ <mask id="fade"><ellipse cx="240" cy="119" rx="240" ry="100" fill="url(#mist)"/></mask>
+ <linearGradient id="edge"><stop stop-color="#6399ff"/><stop offset=".49" stop-color="#3464f9"/><stop offset=".51" stop-color="#254fee"/><stop offset="1" stop-color="#1134b4"/></linearGradient>
+ <linearGradient id="pane" x2=".94" y2=".66"><stop stop-color="#eefbff"/><stop offset="1" stop-color="#89b3ff"/></linearGradient>
+ <linearGradient id="glass" x2=".45" y2="1"><stop stop-color="#c4e4ff"/><stop offset=".65" stop-color="#82c2ff"/><stop offset="1" stop-color="#477dff"/></linearGradient>
+ <linearGradient id="cloudside" x2=".35" y2="1"><stop stop-color="#c7e7ff"/><stop offset="1" stop-color="#558aff"/></linearGradient>
+ <linearGradient id="cloud" x1=".25" y1=".4" x2=".9" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#cbe7ff"/></linearGradient>
+ <filter id="shadow" x="-50%" y="-70%" width="200%" height="280%"><feGaussianBlur stdDeviation="10"/></filter>
+ <g id="slab">
+  <path d="M-81 0v13q0 4 6 7l65 32q10 5 20 0l65-32q6-3 6-7V0Z" fill="url(#edge)"/>
+  <path d="M-76 -5l66-33q10-5 20 0L76-5q10 5 0 10L10 38q-10 5-20 0L-76 5q-10-5 0-10Z" fill="url(#pane)" stroke="#e6f5ff" stroke-width="1.5"/>
+  <path d="M-69 14l38 19" stroke="#cafbff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M-24 36.5l3 1.5m4 2 3 1.5" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <path d="M23 37l20-10m7-3 19-9.5" stroke="#75baff" stroke-width="1.6" stroke-linecap="round"/>
+ </g>
+ <g id="cube" stroke="#effbff" stroke-width=".7"><path d="M0 0l16-8 16 8-16 8Z" fill="url(#pane)"/><path d="M0 0v18l16 8V8Z" fill="url(#glass)"/><path d="M32 0v18l-16 8V8Z" fill="#457bfa"/></g>
+ <g id="node"><ellipse rx="6" ry="3.5" fill="#ecf5ff" stroke="#6d9bff"/><ellipse rx="3" ry="1.6" fill="#336dff"/></g>
+ <path id="puff" d="M24 63C-5 63-6 26 18 23C25-6 65-8 72 21C98 17 104 61 77 63Z"/>
+</defs>
+<g mask="url(#fade)"><path fill="url(#grid)" d="M0 0h480v220H0z"/></g>
+<g stroke="#83a9fa" stroke-width="1.25" stroke-linejoin="round"><path d="M250 138l-60 30-65-32-46 23-43-21M300 127l55 28 67-33M285 99l73-36 47 23M229 106l-77-38-55 27"/><path stroke-dasharray="4 4" d="M187 120l-48-24-39 19-37-18M322 122l69-34 55 27M293 154l52 26 24-12"/></g>
+<g fill="#2d62ec" opacity=".23" filter="url(#shadow)"><path d="M158 151l96-40 87 40-91 47Z"/><ellipse cx="119" cy="135" rx="17" ry="7"/><ellipse cx="359" cy="152" rx="20" ry="8"/></g>
+<use href="#node" x="36" y="138"/><use href="#node" x="79" y="159"/><use href="#node" x="422" y="122"/><use href="#node" x="405" y="86"/><use href="#node" x="97" y="95"/><use href="#node" x="369" y="168"/>
+<use href="#slab" x="250" y="131"/><use href="#slab" x="250" y="108"/><use href="#slab" x="250" y="85"/>
+<path d="M180 85l70-35 70 35-70 35Z" fill="url(#glass)" stroke="#eaf8ff"/>
+<ellipse cx="251" cy="91" rx="44" ry="10" fill="#153cda" opacity=".4" filter="url(#shadow)"/>
+<g transform="translate(192 34) skewY(-9) scale(1.15 1.06)">
+<use href="#puff" fill="url(#cloudside)" x="8" y="6"/><use href="#puff" fill="url(#cloudside)" x="4" y="3"/><use href="#puff" fill="url(#cloud)" stroke="white" stroke-width="2"/>
+</g>
+<use href="#cube" transform="translate(102 108) scale(1.14)"/><use href="#cube" transform="translate(339 127) scale(1.14)"/><use href="#cube" transform="translate(347 42) scale(.76)"/><use href="#cube" transform="translate(144 49) scale(.59)"/>
+<g stroke="#81aaff" stroke-width="1.3"><path d="M390 44v10m-5-5h10M139 166v10m-5-5h10M76 71v8m-4-4h8M311 33v9m-4-4h8"/></g>
+</svg>

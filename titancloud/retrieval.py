@@ -41,12 +41,24 @@ class Retriever:
         self.average = float(np.mean(self.lengths))
         self.df = Counter(t for c in self.counts for t in c)
 
-    def retrieve(self, question, k=5):
+    def retrieve(self, question, k=5, *, page=None):
         if not isinstance(question, str) or not question.strip():
             return []
         size = len(self.records)
-        vector = self.collection.query(query_embeddings=embed([question]), n_results=min(20, size),
-                                       include=['distances'], where={'source': CORPUS_NAME})
+        # Filter both rankings before taking top-k. Substrings of an identifier
+        # must not silently select another incident or severity.
+        identifiers = set(re.findall(r'\b(?:err_\w+|p\d+|severity-\d+)\b', question.lower()))
+        eligible = [i for i, record in enumerate(self.records)
+                    if (page is None or record['metadata']['page'] == page)
+                    and identifiers.issubset(self.counts[i])]
+        if not eligible:
+            return []
+        where = {'source': CORPUS_NAME}
+        if page is not None:
+            where = {'$and': [where, {'page': page}]}
+        vector = self.collection.query(query_embeddings=embed([question]), n_results=min(20, len(eligible)),
+                                       ids=[self.records[i]['id'] for i in eligible] if identifiers else None,
+                                       include=['distances'], where=where)
         dense_ids = vector['ids'][0]
         distances = dict(zip(dense_ids, vector['distances'][0]))
         query = tokens(question)
@@ -58,17 +70,13 @@ class Retriever:
             idf = math.log(1 + (size-df+.5)/(df+.5))
             frequency = np.array([c.get(term, 0) for c in self.counts])
             scores += idf * frequency * 2.5 / (frequency + 1.5 * (.25 + .75*self.lengths/self.average))
-        lexical = [int(i) for i in np.argsort(-scores, kind='stable')[:20] if scores[i] > 0]
+        lexical = sorted((i for i in eligible if scores[i] > 0), key=lambda i: -scores[i])[:20]
         fused = Counter()
         for rank, chunk_id in enumerate(dense_ids, 1):
             fused[self.by_id[chunk_id]] += 1/(60+rank)
         for rank, idx in enumerate(lexical, 1):
             fused[idx] += 1/(60+rank)
-        # An exact error identifier is a hard relevance condition, not a synonym.
-        codes = re.findall(r'\bERR_[A-Z0-9_]+\b', question.upper())
         candidates = sorted(fused, key=lambda i: (-fused[i], self.records[i]['id']))
-        if codes:
-            candidates = [i for i in candidates if all(code in self.records[i]['text'].upper() for code in codes)]
         found = []
         for idx in candidates[:k]:
             r = self.records[idx]

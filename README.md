@@ -2,9 +2,21 @@
 
 Project 2 — Hitech Genai Bi weekly Part 2. A Python RAG assistant grounded exclusively in `titancloud_sre_incident_runbook_50p.pdf`.
 
+## Interactive assistant
+
+![TitanCloud assistant with local search and suggested incident questions](artifacts/workspace.jpg)
+
+After setup and indexing, run `python app.py` and open [TitanCloud on localhost](http://127.0.0.1:8766). The server listens only on this computer. The browser needs no build step.
+
+- **Ask AI** sends the question and selected passages to Gemini. Select a cited page to see the exact quote highlighted. Expand the retrieval details to inspect other candidates.
+- **Search** retrieves passages locally without using the API key. Limit either mode to one page. Error codes and severity identifiers must match whole tokens.
+- **Runbook** lets you browse the 50 indexed pages, find text, ask about one page or open the original PDF. The PDF link is available when its hash matches the index.
+- **History** retains the last 30 results in browser storage, plus older bookmarks. **Saved** keeps bookmarked results when you clear history. Deleting an individual result removes it from both views. Copied answers and text downloads include their sources.
+- **Keyboard** controls include Enter to send, Shift+Enter for a new line and Escape to dismiss a dialog. The moon button switches themes.
+
 ## Verified outcome
 
-The live Gemini assessment run passed **5/5 questions**, with **3/3 supported answers citing the correct page** and **2/2 exact refusals**. Evidence Hit@5 = 100%; MRR = 1.000 on the three answerable questions. Seven local regression tests passed. Query evaluation recorded zero document embedding calls, zero PDF extraction calls, and unchanged stored vector hashes. These figures describe this small five-question assessment, not broad accuracy guarantees.
+The live Gemini assessment run passed **5/5 questions**, with **3/3 supported answers citing the correct page** and **2/2 exact refusals**. Evidence Hit@5 = 100%; MRR = 1.000 on the three answerable questions. The original assessment run passed seven local tests. The expanded suite adds four web and retrieval tests. Query evaluation recorded zero document embedding calls, zero PDF extraction calls, and unchanged stored vector hashes. These figures describe this small five-question assessment, not broad accuracy guarantees.
 
 ## Setup and run
 

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TitanCloud · Runbook Assistant</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header><div class="bar">
+    <a class="brand" href="#assistant" aria-label="TitanCloud home">
+      <svg width="38" height="36" viewBox="0 0 38 36" aria-hidden="true">
+        <path d="M1 23q0-6 7-8C10 2 29 2 31 16a7 7 0 0 1-1 14H8a7 7 0 0 1-7-7" fill="#315eff"/>
+        <path d="m7 23 12-12 12 12h-7l-5-5-5 5z" fill="#fff"/><path d="m14 27 5-5 5 5z" fill="#9dccff"/>
+      </svg>TitanCloud
+    </a>
+    <nav aria-label="Workspace">
+      <a href="#assistant"><i data-icon="spark"></i>Assistant</a>
+      <a href="#runbook"><i data-icon="book"></i>Runbook</a>
+      <a href="#history"><i data-icon="history"></i>History</a>
+      <a href="#saved"><i data-icon="bookmark"></i>Saved</a>
+    </nav>
+    <div class="tools"><button id="status" aria-label="View system status"><span class="dot"></span><span id="health">Connecting</span></button><button id="theme" class="icon" title="Toggle theme" aria-label="Toggle theme"><i data-icon="moon"></i></button></div>
+  </div></header>
+  <main>
+    <div id="notice" role="alert" hidden></div>
+    <section id="assistant" hidden>
+      <div class="hero">
+        <div><div class="eyebrow"><span></span>SRE WORKSPACE</div>
+        <h1>Runbook Assistant</h1>
+        <p>Get answers with citations from the TitanCloud incident runbook.</p></div>
+        <img src="/stack.svg" alt="">
+      </div>
+      <form id="composer">
+        <div class="writing"><i data-icon="spark"></i>
+          <textarea id="question" rows="2" maxlength="1200" placeholder="Ask about incidents, SLAs, or error codes…" aria-label="Runbook question" required></textarea>
+        </div>
+        <div class="actions">
+          <div class="modes" role="group" aria-label="Query mode">
+            <button id="ask" type="button" aria-pressed="true" title="Ask Gemini using retrieved evidence"><i data-icon="spark"></i>Ask AI</button>
+            <button id="search" type="button" aria-pressed="false" title="Find passages locally without Gemini"><i data-icon="search"></i>Search</button>
+          </div>
+          <button class="scope" type="button" id="scope" title="Choose a page to search"><i data-icon="pages"></i><span>All pages</span><i data-icon="down"></i></button>
+          <span class="hint">Press Enter <i data-icon="enter"></i></span>
+          <button id="send" class="primary" type="submit"><span>Ask</span><i data-icon="arrow"></i></button>
+        </div>
+      </form>
+      <section id="results" aria-live="polite" hidden></section>
+      <div id="landing">
+        <div class="section-header"><h2>Suggested questions</h2><button id="shuffle" class="text"><i data-icon="shuffle"></i>Shuffle</button></div>
+        <div class="cards" id="ideas"></div>
+        <div class="section-header"><h2>Knowledge source</h2></div>
+        <a class="source panel" href="#runbook">
+          <span class="tile pdf"><i data-icon="file"></i></span>
+          <div><strong>TitanCloud SRE &amp; Incident Runbook</strong><small id="sourceInfo">PDF</small></div>
+          <span class="link">Open runbook <i data-icon="right"></i></span>
+        </a>
+      </div>
+    </section>
+    <section id="library" hidden>
+      <div class="title"><h1 id="listTitle"></h1><button class="outline" id="clear">Clear history</button></div>
+      <div class="filter"><i data-icon="search"></i><input type="search" id="filter" aria-label="Filter questions" placeholder="Find a question or answer…"></div>
+      <div id="list"></div>
+    </section>
+    <section id="runbook" hidden>
+      <div class="title"><h1>Runbook</h1><a id="pdf" class="outline" target="_blank" rel="noopener" hidden>Open PDF <i data-icon="external"></i></a></div>
+      <div class="reader">
+        <aside class="panel">
+          <div class="filter"><i data-icon="search"></i><input type="search" id="find" placeholder="Find text or a page…" aria-label="Search all pages"></div>
+          <div id="pages"></div>
+        </aside>
+        <article class="panel" id="page"></article>
+      </div>
+    </section>
+  </main>
+  <dialog id="dialog" aria-labelledby="dialogTitle"><div class="title"><h2 id="dialogTitle"></h2><button class="icon" id="close" aria-label="Close"><i data-icon="close"></i></button></div><div id="dialogBody"></div></dialog>
+  <div role="status" id="toast" hidden></div>
+</body>
+</html>
