@@ -11,7 +11,7 @@ The live Gemini assessment run passed **5/5 questions**, with **3/3 supported an
 Python 3.13 was used for validation. Dependencies are pinned in `requirements.txt`.
 
 ```bash
-cd /Users/sagarkumar_07/Desktop/GenAi_TEST/titancloud-sre-assistant
+cd titancloud-sre-assistant
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -108,12 +108,6 @@ The screenshot displays the saved live run rather than fabricating terminal outp
 
 The repository includes source code, pinned requirements, tests, `.env.example`, and submission artifacts. Secrets, virtual environments, Chroma files, the confidential PDF and full extracted corpus/evidence dumps are ignored. The assigned PDF remains available locally, and a reviewer should obtain their authorized copy and run ingestion. No study-guide content is indexed. Do not publish `.env` or the runbook PDF.
 
-A local Git commit is prepared. **No GitHub push has been claimed.** A repository destination has not been provided; CLI authentication was invalid during checking. The GitHub connector is connected, but no target repository was selected. For a CLI push to a user-selected repository, authenticate and then run:
+The completed submission is uploaded to [Sagar07Kr/GenAi_BiWeeklty_TEST](https://github.com/Sagar07Kr/GenAi_BiWeeklty_TEST), branch `main`. The GitHub connector is used for upload because local `gh` CLI authentication was invalid. The full assigned PDF and real API key remain local and are excluded from the repository.
 
-```bash
-gh auth login -h github.com
-git remote add origin https://github.com/YOUR_ACCOUNT/YOUR_REPOSITORY.git
-git push -u origin HEAD
-```
-
-Create an empty destination repository first if needed. If `origin` already exists, use `git remote set-url origin ...` instead. `YOUR_ACCOUNT/YOUR_REPOSITORY` is a placeholder, not a claimed submission URL. The original test's end time was not supplied, so compliance with its allotted push duration cannot be verified.
+Clone this repository, put the assigned PDF in `data/`, configure `.env`, and run the setup commands above. The original test's end time was not supplied, so compliance with its allotted push duration cannot be verified.
