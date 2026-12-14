@@ -1,0 +1,5 @@
+-r requirements.txt
+PyMuPDF>=1.24
+pytesseract>=0.3.13
+Pillow>=11
+# Also install the Tesseract executable. Not needed for the assigned digital PDF.

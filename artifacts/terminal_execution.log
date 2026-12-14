@@ -1,0 +1,69 @@
+Validation execution UTC: 2026-12-14T07:00:50.427225+00:00
+Saved-evaluation mode: True (saved results came from the live Gemini API run recorded in evaluation_results.json)
+
+$ python ingest.py
+Existing index reused: 97 chunks; 0 document embeddings generated.
+Exit status: 0
+
+$ python -m unittest discover -s tests -v
+test_all_fifty_pages_and_stable_ids (test_pipeline.PipelineTests.test_all_fifty_pages_and_stable_ids) ... ok
+test_critical_procedures_are_not_fragmented (test_pipeline.PipelineTests.test_critical_procedures_are_not_fragmented) ... ok
+test_exact_refusal (test_pipeline.PipelineTests.test_exact_refusal) ... ok
+test_preserve_critical_text (test_pipeline.PipelineTests.test_preserve_critical_text) ... ok
+test_reject_fabricated_quote_source_or_numeric_value (test_pipeline.PipelineTests.test_reject_fabricated_quote_source_or_numeric_value) ... ok
+test_reopen_does_not_embed_documents (test_pipeline.PipelineTests.test_reopen_does_not_embed_documents) ... ok
+test_retrieval_and_exact_error_code (test_pipeline.PipelineTests.test_retrieval_and_exact_error_code) ... W1214 12:30:56.527000 25660 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 7219.96it/s]
+ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 5.717s
+
+OK
+Exit status: 0
+
+$ python evaluate.py --show-saved
+PROJECT 2 | Enterprise Cloud SRE & Incident Runbook Assistant
+Corpus: titancloud_sre_incident_runbook_50p.pdf | 50 pages
+Local embeddings + persistent Chroma + BM25/RRF + Gemini
+
+Q1. What exact service-credit percentage is owed to enterprise customers if monthly cluster uptime falls to 99.2%?
+Answer: If monthly cluster uptime falls to 99.2%, enterprise customers are owed a 25% service credit applied against their monthly cluster invoice.
+Sources: titancloud-p009-c01-494897c47cf8
+Verified: PASS
+
+Q2. When error code ERR_PG_REPLICA_LAG is triggered, what is the maximum replication-lag threshold, in seconds, before automatic failover begins?
+Answer: When error code ERR_PG_REPLICA_LAG is triggered, the maximum permitted replication lag threshold before automatic failover begins is strictly 45 seconds.
+Sources: titancloud-p022-c01-b590b8b28628
+Verified: PASS
+
+Q3. What is TitanCloud's current stock ticker price on the NASDAQ exchange?
+Answer: [not found]
+Sources: []
+Verified: PASS
+
+Q4. How many minutes does the L1 On-Call Engineer have to acknowledge a Severity-1 (P0) alert before it is escalated to the VP of Infrastructure?
+Answer: The L1 On-Call Engineer has a maximum of 5 minutes to acknowledge a Severity-1 (P0) alert before it triggers further escalation, and if the alert remains unacknowledged for 15 minutes total, it automatically escalates to the VP of Infrastructure.
+Sources: titancloud-p041-c01-d3c014d1a0ac
+Verified: PASS
+
+Q5. What is the approved procedure for replacing a cracked screen on a company-issued iPhone 15?
+Answer: [not found]
+Sources: []
+Verified: PASS
+
+Assessment: 5/5 passed | Citations: 5/5
+Evidence Hit@5: 100% | MRR: 1.000
+Unsupported questions refused: 2/2
+Document embedding calls during evaluation: 0
+PDF extraction calls during evaluation: 0
+Query did not change stored document vectors: True
+Exit status: 0
+
+$ python prepare_submission.py
+Prepared README.md, PORTAL_SUBMISSION.txt, evaluation summary and actual-results HTML viewer.
+Exit status: 0
+
+Validation completed successfully.

@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+storage/
+.cache/
+.DS_Store
+data/*.pdf
+artifacts/extracted_pages.json
+artifacts/titancloud_sre_incident_runbook_50p.txt
+artifacts/GenAI_RAG_Exam_Guide.txt
+artifacts/chunks.json
+artifacts/retrieval_trace.json
+artifacts/pdf-review/

@@ -1,0 +1,371 @@
+{
+  "created_utc": "2026-12-14T06:53:08.058277+00:00",
+  "source": "titancloud_sre_incident_runbook_50p.pdf",
+  "pdf_sha256": "c367780fdc636e1798e250eca0b675d33d3cc4c895ee156b404d58294d524e3f",
+  "page_count": 50,
+  "chunks": 97,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "dimensions": 384,
+  "max_chunk_tokens": 214,
+  "max_chars": 1000,
+  "overlap_chars": 160,
+  "collection": "titancloud_runbook_v1",
+  "ocr_pages": [],
+  "quality": {
+    "page_count": 50,
+    "pages": [
+      {
+        "characters": 1554,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7838,
+        "needs_ocr": false,
+        "page": 1
+      },
+      {
+        "characters": 1515,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7782,
+        "needs_ocr": false,
+        "page": 2
+      },
+      {
+        "characters": 1527,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7819,
+        "needs_ocr": false,
+        "page": 3
+      },
+      {
+        "characters": 1518,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7806,
+        "needs_ocr": false,
+        "page": 4
+      },
+      {
+        "characters": 1524,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7776,
+        "needs_ocr": false,
+        "page": 5
+      },
+      {
+        "characters": 1554,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7838,
+        "needs_ocr": false,
+        "page": 6
+      },
+      {
+        "characters": 1515,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7782,
+        "needs_ocr": false,
+        "page": 7
+      },
+      {
+        "characters": 1527,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7819,
+        "needs_ocr": false,
+        "page": 8
+      },
+      {
+        "characters": 1164,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7165,
+        "needs_ocr": false,
+        "page": 9
+      },
+      {
+        "characters": 1532,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7735,
+        "needs_ocr": false,
+        "page": 10
+      },
+      {
+        "characters": 1562,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7798,
+        "needs_ocr": false,
+        "page": 11
+      },
+      {
+        "characters": 1523,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7741,
+        "needs_ocr": false,
+        "page": 12
+      },
+      {
+        "characters": 1535,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7779,
+        "needs_ocr": false,
+        "page": 13
+      },
+      {
+        "characters": 1526,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7765,
+        "needs_ocr": false,
+        "page": 14
+      },
+      {
+        "characters": 1532,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7735,
+        "needs_ocr": false,
+        "page": 15
+      },
+      {
+        "characters": 1562,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7798,
+        "needs_ocr": false,
+        "page": 16
+      },
+      {
+        "characters": 1523,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7741,
+        "needs_ocr": false,
+        "page": 17
+      },
+      {
+        "characters": 1535,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7779,
+        "needs_ocr": false,
+        "page": 18
+      },
+      {
+        "characters": 1526,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7765,
+        "needs_ocr": false,
+        "page": 19
+      },
+      {
+        "characters": 1532,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7735,
+        "needs_ocr": false,
+        "page": 20
+      },
+      {
+        "characters": 1562,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7798,
+        "needs_ocr": false,
+        "page": 21
+      },
+      {
+        "characters": 1184,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7593,
+        "needs_ocr": false,
+        "page": 22
+      },
+      {
+        "characters": 1535,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7779,
+        "needs_ocr": false,
+        "page": 23
+      },
+      {
+        "characters": 1526,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7765,
+        "needs_ocr": false,
+        "page": 24
+      },
+      {
+        "characters": 1532,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7735,
+        "needs_ocr": false,
+        "page": 25
+      },
+      {
+        "characters": 1562,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7798,
+        "needs_ocr": false,
+        "page": 26
+      },
+      {
+        "characters": 1523,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7741,
+        "needs_ocr": false,
+        "page": 27
+      },
+      {
+        "characters": 1535,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7779,
+        "needs_ocr": false,
+        "page": 28
+      },
+      {
+        "characters": 1526,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7765,
+        "needs_ocr": false,
+        "page": 29
+      },
+      {
+        "characters": 1532,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7735,
+        "needs_ocr": false,
+        "page": 30
+      },
+      {
+        "characters": 1562,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7798,
+        "needs_ocr": false,
+        "page": 31
+      },
+      {
+        "characters": 1523,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7741,
+        "needs_ocr": false,
+        "page": 32
+      },
+      {
+        "characters": 1535,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7779,
+        "needs_ocr": false,
+        "page": 33
+      },
+      {
+        "characters": 1526,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7765,
+        "needs_ocr": false,
+        "page": 34
+      },
+      {
+        "characters": 1532,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7735,
+        "needs_ocr": false,
+        "page": 35
+      },
+      {
+        "characters": 1562,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7798,
+        "needs_ocr": false,
+        "page": 36
+      },
+      {
+        "characters": 1523,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7741,
+        "needs_ocr": false,
+        "page": 37
+      },
+      {
+        "characters": 1535,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7779,
+        "needs_ocr": false,
+        "page": 38
+      },
+      {
+        "characters": 1526,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7765,
+        "needs_ocr": false,
+        "page": 39
+      },
+      {
+        "characters": 1532,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7735,
+        "needs_ocr": false,
+        "page": 40
+      },
+      {
+        "characters": 1134,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7302,
+        "needs_ocr": false,
+        "page": 41
+      },
+      {
+        "characters": 1523,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7741,
+        "needs_ocr": false,
+        "page": 42
+      },
+      {
+        "characters": 1535,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7779,
+        "needs_ocr": false,
+        "page": 43
+      },
+      {
+        "characters": 1526,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7765,
+        "needs_ocr": false,
+        "page": 44
+      },
+      {
+        "characters": 1532,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7735,
+        "needs_ocr": false,
+        "page": 45
+      },
+      {
+        "characters": 1562,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7798,
+        "needs_ocr": false,
+        "page": 46
+      },
+      {
+        "characters": 1523,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7741,
+        "needs_ocr": false,
+        "page": 47
+      },
+      {
+        "characters": 1535,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7779,
+        "needs_ocr": false,
+        "page": 48
+      },
+      {
+        "characters": 1526,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7765,
+        "needs_ocr": false,
+        "page": 49
+      },
+      {
+        "characters": 1532,
+        "replacement_ratio": 0.0,
+        "alphabetic_ratio": 0.7735,
+        "needs_ocr": false,
+        "page": 50
+      }
+    ],
+    "ocr_pages": []
+  }
+}

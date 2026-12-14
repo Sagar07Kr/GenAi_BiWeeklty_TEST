@@ -1,0 +1,7 @@
+# Validated on Python 3.13.12. Python 3.11+ recommended.
+chromadb==1.5.9
+sentence-transformers==6.1.0
+pypdf==6.20.1
+numpy==2.5.0
+python-dotenv==1.2.4
+certifi==2026.7.22

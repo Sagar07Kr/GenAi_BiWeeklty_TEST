@@ -1,0 +1,21 @@
+Project name: Enterprise Cloud SRE & Incident Runbook Assistant
+
+Q1. What exact service-credit percentage is owed to enterprise customers if monthly cluster uptime falls to 99.2%?
+If monthly cluster uptime falls to 99.2%, enterprise customers are owed a 25% service credit applied against their monthly cluster invoice.
+Sources: titancloud-p009-c01-494897c47cf8 (PDF page 9)
+
+Q2. When error code ERR_PG_REPLICA_LAG is triggered, what is the maximum replication-lag threshold, in seconds, before automatic failover begins?
+When error code ERR_PG_REPLICA_LAG is triggered, the maximum permitted replication lag threshold before automatic failover begins is strictly 45 seconds.
+Sources: titancloud-p022-c01-b590b8b28628 (PDF page 22)
+
+Q3. What is TitanCloud's current stock ticker price on the NASDAQ exchange?
+[not found]
+Sources: []
+
+Q4. How many minutes does the L1 On-Call Engineer have to acknowledge a Severity-1 (P0) alert before it is escalated to the VP of Infrastructure?
+The L1 On-Call Engineer has a maximum of 5 minutes to acknowledge a Severity-1 (P0) alert before it triggers further escalation, and if the alert remains unacknowledged for 15 minutes total, it automatically escalates to the VP of Infrastructure.
+Sources: titancloud-p041-c01-d3c014d1a0ac (PDF page 41)
+
+Q5. What is the approved procedure for replacing a cracked screen on a company-issued iPhone 15?
+[not found]
+Sources: []

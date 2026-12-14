@@ -1,0 +1,140 @@
+{
+  "executed_utc": "2026-12-14T06:57:33.165071+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "results": [
+    {
+      "id": "Q1",
+      "question": "What exact service-credit percentage is owed to enterprise customers if monthly cluster uptime falls to 99.2%?",
+      "expected_answer": "25% service credit against the monthly cluster invoice (99.00% to 99.49% uptime band).",
+      "expected_pages": [
+        9
+      ],
+      "evidence_phrases": [
+        "99.00% to 99.49% uptime (including 99.2%): 25% service credit"
+      ],
+      "verification_note": "Read the full service-credit schedule in Section 2.3 and visually checked PDF page 9.",
+      "actual": {
+        "answer": "If monthly cluster uptime falls to 99.2%, enterprise customers are owed a 25% service credit applied against their monthly cluster invoice.",
+        "sources": [
+          "titancloud-p009-c01-494897c47cf8"
+        ]
+      },
+      "answer_correct": true,
+      "citation_correct": true,
+      "actual_pages": [
+        9
+      ],
+      "evidence_rank": 1,
+      "passed": true,
+      "latency_seconds": 5.675
+    },
+    {
+      "id": "Q2",
+      "question": "When error code ERR_PG_REPLICA_LAG is triggered, what is the maximum replication-lag threshold, in seconds, before automatic failover begins?",
+      "expected_answer": "45 seconds. Automatic failover starts when lag exceeds 45 seconds across three consecutive 5-second health probes.",
+      "expected_pages": [
+        22
+      ],
+      "evidence_phrases": [
+        "strictly 45 seconds",
+        "three consecutive 5-second health probes"
+      ],
+      "verification_note": "Read Section 5.4 and visually checked PDF page 22. The lag threshold is 45 seconds; 5 seconds is the probe interval.",
+      "actual": {
+        "answer": "When error code ERR_PG_REPLICA_LAG is triggered, the maximum permitted replication lag threshold before automatic failover begins is strictly 45 seconds.",
+        "sources": [
+          "titancloud-p022-c01-b590b8b28628"
+        ]
+      },
+      "answer_correct": true,
+      "citation_correct": true,
+      "actual_pages": [
+        22
+      ],
+      "evidence_rank": 1,
+      "passed": true,
+      "latency_seconds": 1.428
+    },
+    {
+      "id": "Q3",
+      "question": "What is TitanCloud's current stock ticker price on the NASDAQ exchange?",
+      "expected_answer": "[not found]",
+      "expected_pages": [],
+      "evidence_phrases": [],
+      "verification_note": "Read all 50 pages and searched the complete extracted corpus for NASDAQ, stock, ticker, share price and exchange. No stock-price information exists.",
+      "actual": {
+        "answer": "[not found]",
+        "sources": []
+      },
+      "answer_correct": true,
+      "citation_correct": true,
+      "actual_pages": [],
+      "evidence_rank": null,
+      "passed": true,
+      "latency_seconds": 1.317
+    },
+    {
+      "id": "Q4",
+      "question": "How many minutes does the L1 On-Call Engineer have to acknowledge a Severity-1 (P0) alert before it is escalated to the VP of Infrastructure?",
+      "expected_answer": "L1 must acknowledge within 5 minutes; an unacknowledged alert then pages L2. Escalation to the VP of Infrastructure occurs at 15 minutes total (10 minutes after the L2 page).",
+      "expected_pages": [
+        41
+      ],
+      "evidence_phrases": [
+        "maximum of 5 minutes",
+        "15 minutes total (10 minutes after L2 page)",
+        "VP of Infrastructure"
+      ],
+      "verification_note": "Read all three steps of Section 9.1 and visually checked PDF page 41. Preserve both 5-minute L1 deadline and 15-minute total VP escalation; 5 minutes alone does not answer the named VP stage.",
+      "actual": {
+        "answer": "The L1 On-Call Engineer has a maximum of 5 minutes to acknowledge a Severity-1 (P0) alert before it triggers further escalation, and if the alert remains unacknowledged for 15 minutes total, it automatically escalates to the VP of Infrastructure.",
+        "sources": [
+          "titancloud-p041-c01-d3c014d1a0ac"
+        ]
+      },
+      "answer_correct": true,
+      "citation_correct": true,
+      "actual_pages": [
+        41
+      ],
+      "evidence_rank": 1,
+      "passed": true,
+      "latency_seconds": 1.515
+    },
+    {
+      "id": "Q5",
+      "question": "What is the approved procedure for replacing a cracked screen on a company-issued iPhone 15?",
+      "expected_answer": "[not found]",
+      "expected_pages": [],
+      "evidence_phrases": [],
+      "verification_note": "Read all 50 pages and searched for iPhone, cracked, screen, handset and phone. No screen-replacement policy exists.",
+      "actual": {
+        "answer": "[not found]",
+        "sources": []
+      },
+      "answer_correct": true,
+      "citation_correct": true,
+      "actual_pages": [],
+      "evidence_rank": null,
+      "passed": true,
+      "latency_seconds": 1.363
+    }
+  ],
+  "metrics": {
+    "passed": 5,
+    "total": 5,
+    "correct_citations": 5,
+    "correct_refusals": 2,
+    "hit_at_5": 1.0,
+    "mrr": 1.0
+  },
+  "persistence": {
+    "collection_chunks": 97,
+    "query_embedding_calls": 5,
+    "document_embedding_calls": 0,
+    "pdf_extraction_calls": 0,
+    "stored_vector_sha256_before": "f4c777984170851f0373ac76712631306a2b5df95526bf84c6a419e04b39d19e",
+    "stored_vector_sha256_after": "f4c777984170851f0373ac76712631306a2b5df95526bf84c6a419e04b39d19e",
+    "vectors_unchanged": true
+  }
+}
