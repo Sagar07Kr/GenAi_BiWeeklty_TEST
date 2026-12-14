@@ -33,6 +33,7 @@ The live Gemini assessment run passed **5/5 questions**, with **3/3 supported an
 Python 3.13 was used for validation. Dependencies are pinned in `requirements.txt`.
 
 ```bash
+git clone https://github.com/Sagar07Kr/GenAi_BiWeeklty_TEST.git titancloud-sre-assistant  # new machine only
 cd titancloud-sre-assistant
 python3 -m venv .venv
 source .venv/bin/activate
@@ -124,7 +125,7 @@ The screenshot displays the saved live run rather than fabricating terminal outp
 
 The repository includes source code, pinned requirements, tests, `.env.example`, and submission artifacts. Secrets, virtual environments, Chroma files, the confidential PDF and full extracted corpus/evidence dumps are ignored. The assigned PDF remains available locally, and a reviewer should obtain their authorized copy and run ingestion. No study-guide content is indexed. Do not publish `.env` or the runbook PDF.
 
-The completed submission is uploaded to [Sagar07Kr/GenAi_BiWeeklty_TEST](https://github.com/Sagar07Kr/GenAi_BiWeeklty_TEST), branch `main`. The GitHub connector is used for upload because local `gh` CLI authentication was invalid. The full assigned PDF and real API key remain local and are excluded from the repository.
+The completed submission is uploaded to [Sagar07Kr/GenAi_BiWeeklty_TEST](https://github.com/Sagar07Kr/GenAi_BiWeeklty_TEST), branch `main`. The completed Git history was pushed using the configured Git credentials. The GitHub connector could read the repository but returned HTTP 403 for writes; normal `git push` succeeded. The full assigned PDF and real API key remain local and are excluded from the repository.
 
 Clone this repository, put the assigned PDF in `data/`, configure `.env`, and run the setup commands above. The original test's end time was not supplied, so compliance with its allotted push duration cannot be verified.
 '''
@@ -141,7 +142,7 @@ Live execution: {report['executed_utc']} (UTC); model: {report['model']}.
 - All 50 pages have readable text; OCR pages: none. Seven local unit tests passed.
 - Manual evidence review: generated claims and exact values match pages 9/22/41; Q4 retains both 5- and 15-minute stages. Q2 correctly returns the lag threshold; the independent expected answer also records the probe condition. No assessment mismatch found.
 
-Limitations: five questions are a small benchmark; key-fact and quotation checks are not a complete semantic proof. General multi-page questions, adversarial prompts and the optional OCR path have not been comprehensively evaluated. Query generation needs Gemini access and quota. Arbitrary questions may require retrieval tuning. The confidential corpus and Chroma database are intentionally local; reviewers must supply the assigned PDF and rebuild. GitHub destination/push and test-window timing remain unverified. The screenshot is of the local saved-output viewer, with a separate terminal execution log.
+Limitations: five questions are a small benchmark; key-fact and quotation checks are not a complete semantic proof. General multi-page questions, adversarial prompts and the optional OCR path have not been comprehensively evaluated. Query generation needs Gemini access and quota. Arbitrary questions may require retrieval tuning. The confidential corpus and Chroma database are intentionally local; reviewers must supply the assigned PDF and rebuild. GitHub upload completed on branch `main`; test-window timing remains unverified because no deadline was supplied. The screenshot is of the local saved-output viewer, with a separate terminal execution log.
 '''
     (ARTIFACTS/'evaluation_summary.md').write_text(summary)
     page='''<!doctype html><html lang="en"><meta charset="utf-8"><title>Project 2 — Verified execution output</title><style>
